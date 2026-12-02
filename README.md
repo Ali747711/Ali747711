@@ -1,6 +1,6 @@
 <img src="./assets/banner.gif" width="100%" alt="" />
 
-### Ali Nabiev
+### Nabiev Azamat (Ali)
 
 Software & AI Engineer at **Yieldus**, Seoul.  
 Turning complex ideas into software people actually rely on.
