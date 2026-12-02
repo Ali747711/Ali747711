@@ -2,23 +2,16 @@
   <img src="./assets/banner.gif" width="100%" alt="" />
 </p>
 
-### Ali Nabiev
+<h3 align="center">Ali Nabiev</h3>
 
-Software & AI Engineer at **Yieldus**, Seoul.  
-Building full-stack systems, async media pipelines, and applied AI.
+<p align="center">
+  Software &amp; AI Engineer at <b>Yieldus</b> &nbsp;·&nbsp; Seoul<br/>
+  <em>Turning complex ideas into software people actually rely on.</em>
+</p>
 
----
+<br/>
 
-**Selected**
-
-- [**Chayxona**](https://github.com/Ali747711/chayxona) — Local-first terminal room where Claude, Codex, and Antigravity debate and review code live.
-- [**Dion**](https://github.com/Ali747711/Dion-GenAI) — Private AI music studio with durable jobs and an exactly-once credit ledger.
-- [**media-worker**](https://github.com/Ali747711/media-worker) — Async audio worker for Chromaprint fingerprinting, watermarking, and HLS transcoding.
-- [**genImage v2**](https://github.com/Ali747711/genimage-v2) — Reference-guided product poster pipeline on NestJS, PostgreSQL, and OpenAI.
-
----
-
-<p>
+<p align="center">
   <a href="https://ali-pro.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg" />
