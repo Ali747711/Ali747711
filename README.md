@@ -1,6 +1,6 @@
 ### Ali Nabiev
 
-Software Engineer at **Yieldus**, Seoul.  
+Software & AI Engineer at **Yieldus**, Seoul.  
 Building full-stack systems, async media pipelines, and applied AI.
 
 ---
