@@ -1,17 +1,16 @@
-<p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="" />
-</p>
+<img src="./assets/banner.gif" width="100%" alt="" />
 
-<h3 align="center">Ali Nabiev</h3>
+### Ali Nabiev
 
-<p align="center">
-  Software &amp; AI Engineer at <b>Yieldus</b> &nbsp;·&nbsp; Seoul<br/>
-  <em>Turning complex ideas into software people actually rely on.</em>
-</p>
+Software & AI Engineer at **Yieldus** in Seoul.
 
-<br/>
+I build software that has to work in the real world — from backend APIs and async media pipelines to AI products with real guardrails, not just prompt demos. Most of my day is spent in TypeScript, NestJS, React, PostgreSQL, and Docker, shipping systems end to end.
 
-<p align="center">
+Outside of work, I build developer tools and AI experiments — like [**Chayxona**](https://github.com/Ali747711/chayxona) (a local terminal room where Claude, Codex, and Antigravity review code together) and [**Dion**](https://github.com/Ali747711/Dion-GenAI) (a private AI music studio with durable jobs and an exact credit ledger).
+
+More projects, writing, and work history live on [**ali-pro.vercel.app**](https://ali-pro.vercel.app/).
+
+<p>
   <a href="https://ali-pro.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg" />
