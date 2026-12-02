@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.gif" width="100%" alt="" />
+</p>
+
 ### Ali Nabiev
 
 Software & AI Engineer at **Yieldus**, Seoul.  
